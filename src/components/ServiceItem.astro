@@ -18,10 +18,10 @@ const iconAttributes = icon ? { src: icon.src, draggable: false, alt: `${label} 
   </div>
 </ServiceLink>
 
-<style lang="scss">
+<style>
   a {
     text-decoration: none;
-    :hover {
+    &:hover {
       opacity: 0.9;
     }
   }
@@ -44,9 +44,9 @@ const iconAttributes = icon ? { src: icon.src, draggable: false, alt: `${label} 
     display: flex;
     align-items: center;
     gap: 8px;
-    h3 {
+    & h3 {
       margin: 0;
-      color: $textColor;
+      color: var(--textColor);
     }
     .indicator {
       width: 8px;

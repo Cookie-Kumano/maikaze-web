@@ -1,5 +1,6 @@
 ---
 import '@fortawesome/fontawesome-svg-core/styles.css'
+import '../styles/const.css'
 import Header from '../components/Header.astro'
 import Footer from '../components/Footer.astro'
 import noise from '../assets/noise.png'
@@ -23,7 +24,7 @@ import noise from '../assets/noise.png'
   </body>
 </html>
 
-<style lang="scss">
+<style>
   :global(*) {
     -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
     -webkit-box-shadow: none;
@@ -40,8 +41,8 @@ import noise from '../assets/noise.png'
 
   :global(body) {
     height: 100%;
-    color: $textColor;
-    background-color: $bgColor;
+    color: var(--textColor);
+    background-color: var(--bgColor);
     background-blend-mode: multiply;
     font-family:
       'Helvetica Neue', 'Helvetica', 'Arial', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'BIZ UDGothic',
@@ -56,20 +57,20 @@ import noise from '../assets/noise.png'
   }
 
   .wrapper {
-    width: $screenWidth00;
+    width: var(--screenWidth00);
     padding: 0;
     margin: auto;
 
-    @include mq00 {
-      width: $screenWidth01;
+    @media (--mq00) {
+      width: var(--screenWidth01);
     }
 
-    @include mq01 {
-      width: $screenWidth02;
+    @media (--mq01) {
+      width: var(--screenWidth02);
     }
 
-    @include mq02 {
-      width: $screenWidth03;
+    @media (--mq02) {
+      width: var(--screenWidth03);
     }
   }
 </style>

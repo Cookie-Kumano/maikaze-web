@@ -1,6 +1,5 @@
 # build output
 dist/
-dist-baseline-5/
 
 # generated types
 .astro/

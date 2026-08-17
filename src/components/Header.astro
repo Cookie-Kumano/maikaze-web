@@ -27,7 +27,7 @@ const openInNewTabIcon = icon(faArrowUpRightFromSquare, { styles: { width: '0.6e
     </nav>
   </header>
 
-  <style lang="scss">
+  <style>
     header {
       height: 40px;
       display: flex;
@@ -36,18 +36,18 @@ const openInNewTabIcon = icon(faArrowUpRightFromSquare, { styles: { width: '0.6e
     }
 
     nav {
-      li {
+      & li {
         list-style-type: none;
       }
-      a {
+      & a {
         text-decoration: none;
         padding: 0 4px;
-        color: $bgColor;
-        text-shadow: 0 1px 0 $secAccentColor;
+        color: var(--bgColor);
+        text-shadow: 0 1px 0 var(--secAccentColor);
         font-weight: 600;
         font-size: 1.2rem;
       }
-      a:hover {
+      & a:hover {
         color: #fff;
       }
     }

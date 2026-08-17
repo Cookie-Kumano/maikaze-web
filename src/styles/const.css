@@ -1,0 +1,17 @@
+:root {
+  --textColor: #424242;
+  --bgColor: #fffcee;
+  --accentColor: #ffc107;
+  --accentColorDark: #ffb007;
+  --accentColorLight: #ffd54f;
+  --secAccentColor: #796748;
+  --screenWidth00: 1200px;
+  --screenWidth01: 800px;
+  --screenWidth02: 600px;
+  --screenWidth03: 95vw;
+}
+
+@custom-media --mq00 screen and (min-width: 820px) and (max-width: 1199.8px);
+@custom-media --mq01 screen and (min-width: 620px) and (max-width: 819.8px);
+@custom-media --mq02 screen and (max-width: 619.8px);
+@custom-media --mq03 screen and (max-width: 360px);
