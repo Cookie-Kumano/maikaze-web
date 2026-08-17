@@ -1,0 +1,31 @@
+---
+import Layout from '../layouts/Layout.astro'
+import Card from '../components/Card.astro'
+import SubHeader from '../components/SubHeader.astro'
+---
+
+<Layout>
+  <SubHeader title="歴史" description="舞風サーバの変遷" />
+  <main>
+    <Card title="初代">
+      <p>
+        Mac Pro (Mid 2010) の余剰パーツを使って1台でっち上げたのがすべての始まりです。<br />
+        2020 年当時でも“化石”と呼ばれていた Nehalem 世代の X58 チップセットで CentOS 7 を動かしていました。
+      </p>
+    </Card>
+    <Card title="2代">
+      <p>
+        2022 年の夏に Rocket Lake で新しく組んだマシンです。 <br />
+        まだ構成から自作 PC のノリが多分に感じられますが、仮想化環境として Proxmox VE を採用したのがトピックでした。 <br
+        />
+        現時点では HDD / SSD を増設し、ストレージサーバ「瑞鳳」として稼働しています。
+      </p>
+    </Card>
+    <Card title="3代">
+      <p>
+        2025 年の春頃に省電力化と将来的なクラスタリングを念頭に、ミニ PC を採用しました。 <br />
+        ソフトウェアの構成は大きく変わっていませんが、初代から引き継いだ技術的負債を整理するために IaC 化を試みており、マイグレーションは今も続いています。
+      </p>
+    </Card>
+  </main>
+</Layout>

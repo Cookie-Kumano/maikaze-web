@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 2134 1622" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1,0,0,1,-1033.33125,-1322.355417)">
+        <g transform="matrix(4.166667,0,0,4.166667,0,0)">
+            <g id="white">
+                <g transform="matrix(0.253242,0.967403,0.967403,-0.253242,461.645985,492.300516)">
+                    <path d="M-181.445,-123.526L-75.708,-123.526L164.092,-219.514L153.243,-260.961L-181.445,-123.526Z" style="fill:rgb(250,250,250);fill-rule:nonzero;"/>
+                </g>
+                <g transform="matrix(1,0,0,1,430.0797,414.5403)">
+                    <path d="M0,194.919L0,292.094L-10.712,292.094L-112.461,-97.175L-74.974,-97.175L0,194.919Z" style="fill:rgb(250,250,250);fill-rule:nonzero;"/>
+                </g>
+                <g transform="matrix(1,0,0,1,569.9113,706.6345)">
+                    <path d="M0,-389.269L-102.346,0L-113.056,0L-113.056,-97.175L-32.133,-389.269L0,-389.269Z" style="fill:rgb(250,250,250);fill-rule:nonzero;"/>
+                </g>
+                <g transform="matrix(0.11699,0.993133,0.993133,-0.11699,782.015468,498.192679)">
+                    <path d="M-175.87,-165.893L190.341,-165.893L185.329,-208.442L-67.883,-210.967L-175.87,-165.893Z" style="fill:rgb(250,250,250);fill-rule:nonzero;"/>
+                </g>
+                <g transform="matrix(1,0,0,1,716.333,339.2045)">
+                    <path d="M0,0C0,-12.058 9.775,-21.833 21.833,-21.833L21.834,-21.833C33.892,-21.833 43.667,-12.058 43.667,0C43.667,12.058 33.892,21.833 21.834,21.833L21.833,21.833C9.775,21.833 0,12.058 0,0" style="fill:rgb(255,74,79);fill-rule:nonzero;"/>
+                </g>
+                <g transform="matrix(1,0,0,1,0,82.235)">
+                    <rect x="716.746" y="317.366" width="42.842" height="307.033" style="fill:rgb(250,250,250);"/>
+                </g>
+            </g>
+        </g>
+        <g transform="matrix(4.166667,0,0,4.166667,0,0)">
+            <g id="normal">
+                <g transform="matrix(0.253242,0.967403,0.967403,-0.253242,461.645985,492.300516)">
+                    <path d="M-181.445,-123.526L-75.708,-123.526L164.092,-219.514L153.243,-260.961L-181.445,-123.526Z" style="fill:rgb(242,194,19);fill-rule:nonzero;"/>
+                </g>
+                <g transform="matrix(1,0,0,1,430.0797,414.5403)">
+                    <path d="M0,194.919L0,292.094L-10.712,292.094L-112.461,-97.175L-74.974,-97.175L0,194.919Z" style="fill:rgb(242,194,19);fill-rule:nonzero;"/>
+                </g>
+                <g transform="matrix(1,0,0,1,569.9113,706.6345)">
+                    <path d="M0,-389.269L-102.346,0L-113.056,0L-113.056,-97.175L-32.133,-389.269L0,-389.269Z" style="fill:rgb(242,194,19);fill-rule:nonzero;"/>
+                </g>
+                <g transform="matrix(0.11699,0.993133,0.993133,-0.11699,782.015468,498.192679)">
+                    <path d="M-175.87,-165.893L190.341,-165.893L185.329,-208.442L-67.883,-210.967L-175.87,-165.893Z" style="fill:rgb(242,194,19);fill-rule:nonzero;"/>
+                </g>
+                <g transform="matrix(1,0,0,1,716.333,339.2045)">
+                    <path d="M0,0C0,-12.058 9.775,-21.833 21.833,-21.833L21.834,-21.833C33.892,-21.833 43.667,-12.058 43.667,0C43.667,12.058 33.892,21.833 21.834,21.833L21.833,21.833C9.775,21.833 0,12.058 0,0" style="fill:rgb(255,74,79);fill-rule:nonzero;"/>
+                </g>
+                <g transform="matrix(1,0,0,1,0,82.235)">
+                    <rect x="716.746" y="317.366" width="42.842" height="307.033" style="fill:rgb(242,194,19);"/>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,63 @@
+---
+import ServiceItem from './ServiceItem.astro'
+import blogIcon from '../assets/maikaze-blog.png'
+import maikazeCloudIcon from '../assets/maikaze-cloud-02.svg'
+import misskeyIcon from '../assets/maikaze-misskey.svg'
+import navidromeIcon from '../assets/navidrome.svg'
+import wallabagIcon from '../assets/wallabag.svg'
+---
+
+<status-board>
+  <ServiceItem monitorId="9" label="Blog" link="https://blog.maikaze.moe/" icon={blogIcon} />
+  <ServiceItem monitorId="1" label="Misskey" link="https://mi.maikaze.moe/" icon={misskeyIcon} />
+  <ServiceItem monitorId="2" label="Nextcloud" link="https://cloud.maikaze.moe/" icon={maikazeCloudIcon} />
+  <ServiceItem monitorId="3" label="Navidrome" icon={navidromeIcon} />
+  <ServiceItem monitorId="11" label="wallabag" icon={wallabagIcon} />
+</status-board>
+
+<script>
+  class ServiceBoard extends HTMLElement {
+    connectedCallback() {
+      this.refresh()
+      setInterval(() => this.refresh(), 300000)
+    }
+
+    async refresh() {
+      try {
+        const res = await fetch('https://status.maikaze.moe/api/status-page/heartbeat/maikaze')
+        const data = await res.json()
+
+        // 24h 稼働率 (uptimeList) と 最新状態 (heartbeatList) を取得
+        this.querySelectorAll('[data-monitor-id]').forEach((el) => {
+          const id = el.dataset.monitorId
+
+          const uptimeKey = `${id}_24` // 24h稼働率の取得 (1_24 等のキー)
+          const uptime = data.uptimeList[uptimeKey]
+          const latest = data.heartbeatList[id]?.at(-1)
+
+          if (uptime !== undefined) {
+            const percentage = (uptime * 100).toFixed(1) // 百分率に変換
+            el.querySelector('.uptime').textContent = `Uptime (24h): ${percentage}%`
+          }
+
+          if (latest) {
+            el.setAttribute('data-state', latest.status === 1 ? 'up' : 'down')
+          }
+        })
+      } catch (e) {
+        console.error('Status check failed', e)
+      }
+    }
+  }
+  customElements.define('status-board', ServiceBoard)
+</script>
+
+<style lang="scss">
+  status-board {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 8px;
+  }
+</style>

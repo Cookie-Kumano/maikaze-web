@@ -1,22 +1,75 @@
+---
+import '@fortawesome/fontawesome-svg-core/styles.css'
+import Header from '../components/Header.astro'
+import Footer from '../components/Footer.astro'
+import noise from '../assets/noise.png'
+---
+
 <!doctype html>
-<html lang="en">
-	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
-	</head>
-	<body>
-		<slot />
-	</body>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+    <title>maikaze.moe</title>
+  </head>
+  <body style={`background-image: url(${noise.src})`}>
+    <div class="wrapper">
+      <Header />
+      <slot />
+      <Footer />
+    </div>
+  </body>
 </html>
 
-<style>
-	html,
-	body {
-		margin: 0;
-		width: 100%;
-		height: 100%;
-	}
+<style lang="scss">
+  :global(*) {
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+    -webkit-box-shadow: none;
+    box-shadow: none;
+    box-sizing: border-box;
+    outline: none;
+  }
+
+  :global(:root) {
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+  }
+
+  :global(body) {
+    height: 100%;
+    color: $textColor;
+    background-color: $bgColor;
+    background-blend-mode: multiply;
+    font-family:
+      'Helvetica Neue', 'Helvetica', 'Arial', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'BIZ UDGothic',
+      'Hiragino Kaku Gothic Pro', 'Yu Gothic', 'Meiryo', 'sans-serif';
+    margin: 0;
+    min-width: 320px;
+  }
+
+  :global(h2),
+  :global(p) {
+    margin: 0;
+  }
+
+  .wrapper {
+    width: $screenWidth00;
+    padding: 0;
+    margin: auto;
+
+    @include mq00 {
+      width: $screenWidth01;
+    }
+
+    @include mq01 {
+      width: $screenWidth02;
+    }
+
+    @include mq02 {
+      width: $screenWidth03;
+    }
+  }
 </style>

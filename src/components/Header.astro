@@ -1,0 +1,55 @@
+---
+import { Image } from 'astro:assets'
+import { icon } from '@fortawesome/fontawesome-svg-core'
+import { faArrowUpRightFromSquare } from '@fortawesome/free-solid-svg-icons'
+import maikazeLogo from '../assets/maikaze-moe.svg'
+import Card from './Card.astro'
+
+const openInNewTabIcon = icon(faArrowUpRightFromSquare, { styles: { width: '0.6em' } }).html
+---
+
+<Card bgColor="linear-gradient(119deg, #ffe88c, #ffc600 64%, #f2c672)">
+  <header>
+    <a href="/">
+      <Image src={maikazeLogo} alt="maikaze logo" height={40} format="webp" inferSize draggable={false} />
+    </a>
+    <nav>
+      <li>
+        <a href="/architecture">構成</a>
+        <a href="/history">歴史</a>
+        <a href="https://status.maikaze.moe/" target="_blank" rel="noopener noreferrer"
+          >稼働状況 <Fragment set:html={openInNewTabIcon} /></a
+        >
+        <a href="https://blog.maikaze.moe/" target="_blank" rel="noopener noreferrer"
+          >ブログ <Fragment set:html={openInNewTabIcon} /></a
+        >
+      </li>
+    </nav>
+  </header>
+
+  <style lang="scss">
+    header {
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    nav {
+      li {
+        list-style-type: none;
+      }
+      a {
+        text-decoration: none;
+        padding: 0 4px;
+        color: $bgColor;
+        text-shadow: 0 1px 0 $secAccentColor;
+        font-weight: 600;
+        font-size: 1.2rem;
+      }
+      a:hover {
+        color: #fff;
+      }
+    }
+  </style>
+</Card>

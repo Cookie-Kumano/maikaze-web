@@ -4,15 +4,11 @@
     "context": "..",
     "dockerfile": "./Dockerfile"
   },
-  "postCreateCommand": "npm install && npm run dev -- --host 0.0.0.0 --poll 1000",
+  "postCreateCommand": "npm install && npm run dev --host 0.0.0.0 --poll 1000",
   "forwardPorts": [4321],
   "customizations": {
     "vscode": {
-      "extensions": [
-        "dbaeumer.vscode-eslint",
-        "esbenp.prettier-vscode",
-        "astro-build.astro-vscode"
-      ],
+      "extensions": ["dbaeumer.vscode-eslint", "esbenp.prettier-vscode", "astro-build.astro-vscode"],
       "settings": {
         "editor.formatOnSave": true,
         "javascript.format.enable": false,

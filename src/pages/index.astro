@@ -1,11 +1,30 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import Layout from '../layouts/Layout.astro'
+import Card from '../components/Card.astro'
+import ServiceBoard from '../components/ServiceBoard.astro'
+import SubHeader from '../components/SubHeader.astro'
 ---
 
 <Layout>
-	<Welcome />
+  <SubHeader title="MAIKAZE" description="Super Cute Home Server" />
+  <main>
+    <Card title="ようこそ">
+      <div>
+        <p>
+          舞風サーバは、2020年から稼働しているホームラボです。 <br />
+          クラウド一強の時代に、データの所有権を自分で持ちたいという思想から、オンプレでの運用にこだわっています。 <br
+          />
+          まあ、単純に楽しいのと勉強や検証がてら……という面のほうが大きいです。 <br />
+          このウェブページでは、おうちインフラにまつわる色々を紹介します。
+        </p>
+        <!-- 右側になんか可愛いイラストを出したい -->
+      </div>
+    </Card>
+    <div>
+      <Card title="稼働中のサービスとか">
+        <p>稼動中のサービスのうち、当たり障りのないものを掲載してみます。</p>
+        <ServiceBoard />
+      </Card>
+    </div>
+  </main>
 </Layout>
